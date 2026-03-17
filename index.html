@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bharat FPO Safe Foods — From Indian Farms to Global Tables</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="bfsf-styles.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand" onclick="showPage('home')">
+        <div class="nav-logo">B</div>
+        <div class="nav-brand-text">Bharat FPO <span>Safe Foods</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" onclick="showPage('home')" class="active" data-page="home">Home</a></li>
+        <li><a href="#" onclick="showPage('about')" data-page="about">About</a></li>
+        <li><a href="#" onclick="showPage('ecosystem')" data-page="ecosystem">Ecosystem</a></li>
+        <li><a href="#" onclick="showPage('markets')" data-page="markets">Markets</a></li>
+        <li><a href="#" onclick="showPage('farmers')" data-page="farmers">Farmers</a></li>
+        <li><a href="#" onclick="showPage('impact')" data-page="impact">Impact</a></li>
+        <li><a href="#" onclick="showPage('leadership')" data-page="leadership">Leadership</a></li>
+        <li><a href="#" onclick="showPage('contact')" class="nav-cta" data-page="contact">Partner With Us</a></li>
+      </ul>
+      <button class="nav-mobile-toggle" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HOME PAGE ===== -->
+  <div class="page active" id="page-home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="leaf" style="left: 5%; font-size: 24px; animation-delay: 0s;">🌿</div>
+      <div class="leaf" style="left: 15%; font-size: 30px; animation-delay: 2s;">🌱</div>
+      <div class="leaf" style="left: 25%; font-size: 20px; animation-delay: 4s;">🍃</div>
+      <div class="leaf" style="left: 35%; font-size: 28px; animation-delay: 1s;">🌿</div>
+      <div class="leaf" style="left: 55%; font-size: 24px; animation-delay: 3s;">🌱</div>
+      <div class="leaf" style="left: 75%; font-size: 32px; animation-delay: 5s;">🍃</div>
+      <div class="leaf" style="left: 85%; font-size: 22px; animation-delay: 2.5s;">🌿</div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-left">
+            <div class="hero-eyebrow">
+              <div class="hero-eyebrow-dot"></div>
+              India's First FPO Export Ecosystem
+            </div>
+            <h1>From Indian Farms<br>to <em>Global Tables</em></h1>
+            <p class="hero-desc">Empowering India's smallholder farmers, FPOs, and agri-entrepreneurs to access premium
+              global food markets — safely, sustainably, and seamlessly.</p>
+            <div class="hero-actions">
+              <a href="#" class="btn-primary" onclick="showPage('contact')">Partner With Us →</a>
+              <a href="#" class="btn-secondary" onclick="showPage('ecosystem')">Explore Ecosystem</a>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="hero-visual">
+              <div class="hero-journey">
+                <div class="journey-step">
+                  <div class="journey-icon-box">🚜</div>
+                  <div class="journey-text">
+                    <h4>Step 1: Grow</h4>
+                    <p>Grow your best crops with our help.</p>
+                  </div>
+                  <div class="journey-connector"></div>
+                </div>
+                <div class="journey-step" style="animation-delay: 0.2s;">
+                  <div class="journey-icon-box">🏢</div>
+                  <div class="journey-text">
+                    <h4>Step 2: Collect</h4>
+                    <p>We collect and pack your produce safely.</p>
+                  </div>
+                  <div class="journey-connector"></div>
+                </div>
+                <div class="journey-step" style="animation-delay: 0.4s;">
+                  <div class="journey-icon-box">✈️</div>
+                  <div class="journey-text">
+                    <h4>Step 3: Fly</h4>
+                    <p>Your food goes to the best global markets.</p>
+                  </div>
+                  <div class="journey-connector"></div>
+                </div>
+                <div class="journey-step" style="animation-delay: 0.6s;">
+                  <div class="journey-icon-box">💰</div>
+                  <div class="journey-text">
+                    <h4>Step 4: Prosper</h4>
+                    <p>Get the highest price for your hard work.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="farmer-badge">Safe & Reliable ✅</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="container">
+      <div class="stats-bar reveal">
+        <div class="stat-item">
+          <div class="stat-num">1M<span>+</span></div>
+          <div class="stat-label">Smallholder Farmers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">500<span>+</span></div>
+          <div class="stat-label">Partner FPOs</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">25<span>+</span></div>
+          <div class="stat-label">Export Destinations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100<span>%</span></div>
+          <div class="stat-label">Traceable Chain</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="problem-section">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">The Challenge</div>
+          <div class="section-title">Why India's Farmers<br>Need a New Pathway</div>
+          <div class="section-subtitle">Despite having 120 million farmers and the world's largest arable area, India
+            commands only ~2.5% of global agri trade worth USD 2 trillion.</div>
+        </div>
+        <div class="problem-grid">
+          <div class="problem-card reveal">
+            <div class="problem-card-icon" style="background: #FEF3E2;">📉</div>
+            <h3>Poor Farmer Returns</h3>
+            <p>86% of India's cultivators are smallholders trapped in a vicious cycle of low investment, low income,
+              technology gaps, and poor productivity. The farm-to-fork chain captures value everywhere except at the
+              farm gate.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-card-icon" style="background: #E8F5E9;">🔬</div>
+            <h3>Quality & Compliance Gap</h3>
+            <p>Inconsistent quality, lack of certifications, and inability to meet global food safety standards prevent
+              Indian farmers from accessing premium export markets — keeping them locked into low-value domestic
+              channels.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-card-icon" style="background: #E3F2FD;">🧊</div>
+            <h3>Infrastructure Deficit</h3>
+            <p>High wastage levels, fragmented cold chain infrastructure, and prohibitive logistics costs erode margins.
+              Processing levels remain below 5%, leaving immense value unrealised in frozen, dehydrated, and specialty
+              products.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-card-icon" style="background: #F3E5F5;">🌍</div>
+            <h3>Untapped Regions</h3>
+            <p>Central and Eastern India — with surplus labour, multiple crop cycles, and underutilised IQF/cold storage
+              capacity — remains disconnected from export corridors concentrated in western and southern hubs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-section">
+      <div class="container">
+        <div class="value-banner reveal">
+          <div class="section-label">Our Promise</div>
+          <h2>Not Just a Trading Company —<br>A Holistic Export Ecosystem</h2>
+          <p>BFSF integrates every link in the agri-export chain into a single-window platform, enabling small farmers
+            to become credible global suppliers.</p>
+          <div class="value-pillars">
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Markets
+            </div>
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Grower Support
+            </div>
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Certification
+            </div>
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Traceability
+            </div>
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Aggregation
+            </div>
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Logistics
+            </div>
+            <div class="value-pill">
+              <div class="value-pill-dot"></div> Financing
+            </div>
+          </div>
+          <div class="value-promise">Safe. Reliable. Sustainable.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding: 80px 0; text-align: center;">
+      <div class="container reveal">
+        <div class="section-title" style="margin-bottom: 16px;">Ready to Build<br>India's Agri-Export Future?</div>
+        <div class="section-subtitle" style="margin: 0 auto 32px;">Whether you're a buyer, FPO, or processing partner —
+          join the ecosystem that's reshaping how India feeds the world.</div>
+        <a href="#" class="btn-primary" onclick="showPage('contact')" style="font-size: 16px; padding: 16px 36px;">Get
+          In Touch →</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== ABOUT PAGE ===== -->
+  <div class="page" id="page-about">
+    <section style="padding: 140px 0 80px;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">About Bharat FPO Safe Foods</div>
+          <div class="section-title">Positioning India as a Leader<br>in Safe, Traceable Agri Exports</div>
+          <div class="section-subtitle" style="max-width: 700px;">India's first one-stop export fulfilment ecosystem for
+            small and marginal farmers, FPOs, rural SMEs, and agri-entrepreneurs.</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px;">
+          <div class="reveal">
+            <div style="background: var(--clr-forest); color: var(--clr-white); border-radius: 16px; padding: 40px;">
+              <div
+                style="font-family: var(--ff-mono); font-size: 11px; letter-spacing: 2px; color: var(--clr-gold); margin-bottom: 16px;">
+                VISION</div>
+              <p style="font-family: var(--ff-display); font-size: 22px; line-height: 1.5;">Establish India as a leader
+                in safe, certified, and traceable agri-food exports while increasing farmer incomes across the
+                heartland.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <div
+              style="background: var(--clr-white); border: 1px solid var(--clr-border); border-radius: 16px; padding: 40px;">
+              <div
+                style="font-family: var(--ff-mono); font-size: 11px; letter-spacing: 2px; color: var(--clr-sage); margin-bottom: 16px;">
+                MISSION</div>
+              <p
+                style="font-family: var(--ff-display); font-size: 22px; line-height: 1.5; color: var(--clr-forest-deep);">
+                Achieve ₹2,000 crore export-driven business in 3 years by connecting smallholder farmers to markets in
+                the Middle East, Europe, and the USA.</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top: 56px;" class="reveal">
+          <div class="section-label">Why This Matters</div>
+          <h3
+            style="font-family: var(--ff-display); font-size: 28px; color: var(--clr-forest-deep); margin-bottom: 20px;">
+            Small farmers lack market access. We change that.</h3>
+          <p style="font-size: 16px; color: var(--clr-text-muted); line-height: 1.8; max-width: 800px;">India has the
+            world's largest farmer cohort — 120 million cultivators — yet captures a mere 2.5% of the USD 2 trillion
+            global agri-trade. The reasons are systemic: fragmented supply chains, absent certification infrastructure,
+            and zero market linkage for the 86% who are smallholders. BFSF was created to address this gap at scale —
+            not as a middleman, but as an integrated ecosystem orchestrator.</p>
+        </div>
+        <div style="margin-top: 56px;" class="reveal">
+          <div class="section-label">Execution Strategy</div>
+          <div
+            style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; text-align: left;">
+            <div style="border: 1px solid var(--clr-border); border-radius: 12px; padding: 32px;">
+              <div style="font-size: 24px; margin-bottom: 16px;">🏢</div>
+              <h4 style="font-family: var(--ff-display); font-size: 18px; margin-bottom: 12px;">FPO Consolidation</h4>
+              <p style="font-size: 14px; color: var(--clr-text-muted);">Aggregating produce from multiple FPOs to meet
+                the volume and consistency required by global buyers.</p>
+            </div>
+            <div style="border: 1px solid var(--clr-border); border-radius: 12px; padding: 32px;">
+              <div style="font-size: 24px; margin-bottom: 16px;">✅</div>
+              <h4 style="font-family: var(--ff-display); font-size: 18px; margin-bottom: 12px;">Safety & Quality</h4>
+              <p style="font-size: 14px; color: var(--clr-text-muted);">Implementing farm-level traceability and
+                ensuring every batch meets international food safety norms.</p>
+            </div>
+            <div style="border: 1px solid var(--clr-border); border-radius: 12px; padding: 32px;">
+              <div style="font-size: 24px; margin-bottom: 16px;">📈</div>
+              <h4 style="font-family: var(--ff-display); font-size: 18px; margin-bottom: 12px;">Market Linkage</h4>
+              <p style="font-size: 14px; color: var(--clr-text-muted);">Directly connecting Indian farmers to
+                institutional buyers, skipping multiple layers of middlemen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== ECOSYSTEM PAGE ===== -->
+  <div class="page" id="page-ecosystem">
+    <section class="ecosystem-section" style="padding: 140px 0 100px;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">The BFSF Model</div>
+          <div class="section-title">An Integrated Full-Stack<br>Agri-Export Ecosystem</div>
+          <div class="section-subtitle">We solve the "Trust Gap" between small farms and global kitchens through a
+            five-pillar fulfilment model.</div>
+        </div>
+        <div class="ecosystem-grid">
+          <div class="eco-card reveal">
+            <div class="eco-card-num">PILLAR 01</div>
+            <h3>Sourcing & Aggregation</h3>
+            <p>We work directly with FPOs to standardise farming practices and aggregate volumes at rural hubs. No
+              scattered buying.</p>
+            <div class="eco-card-impact">500+ Partner FPOs</div>
+          </div>
+          <div class="eco-card reveal">
+            <div class="eco-card-num">PILLAR 02</div>
+            <h3>Processing & IQF</h3>
+            <p>State-of-the-art cold chain and processing units ensure produce is preserved at peak nutrition for global
+              transit.</p>
+            <div class="eco-card-impact">Zero Wastage Target</div>
+          </div>
+          <div class="eco-card reveal">
+            <div class="eco-card-num">PILLAR 03</div>
+            <h3>Compliance & Certs</h3>
+            <p>We handle APEDA, FSSAI, Global GAP, and US-FDA certifications so farmers can focus only on growing quality
+              crops.</p>
+            <div class="eco-card-impact">100% Export Ready</div>
+          </div>
+          <div class="eco-card reveal">
+            <div class="eco-card-num">PILLAR 04</div>
+            <h3>Logistics & Freight</h3>
+            <p>End-to-end multi-modal logistics from farm gate to international ports, ensuring freshness and shelf-life
+              stability.</p>
+            <div class="eco-card-impact">Farm-to-Port Tracking</div>
+          </div>
+          <div class="eco-card reveal">
+            <div class="eco-card-num">PILLAR 05</div>
+            <h3>Digital Traceability</h3>
+            <p>Every consignment is backed by a digital footprint, allowing buyers to trace produce back to the specific
+              farmer group.</p>
+            <div class="eco-card-impact">High-Trust Blockchain</div>
+          </div>
+          <div class="eco-card reveal" style="background: var(--clr-gold); border: none;">
+            <div class="eco-card-num" style="color: var(--clr-forest-deep);">THE RESULT</div>
+            <h3 style="color: var(--clr-forest-deep);">Premium Brand India</h3>
+            <p style="color: var(--clr-forest-deep); opacity: 0.9;">Positioning Indian produce as high-quality, safe,
+              and ethical in the world's most demanding markets.</p>
+            <div class="eco-card-impact" style="color: var(--clr-forest-deep); border-top-color: rgba(0,0,0,0.1);">Safe.
+              Reliable. Sustainable.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== MARKETS PAGE ===== -->
+  <div class="page" id="page-markets">
+    <section style="padding: 140px 0 60px;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Selling your food to the world</div>
+          <div class="section-title">Where Your Crops Go</div>
+          <div class="section-subtitle" style="font-size: 18px; color: var(--clr-forest-deep); font-weight: 500;">
+            We help you send your high-quality crops to rich countries like Dubai, UK, and USA. 
+            <span style="color: var(--clr-gold); display: block; margin-top: 8px;">More Markets = More Income for your family.</span>
+          </div>
+        </div>
+        
+        <!-- Easy Visual Guide for Farmer -->
+        <div class="farmer-market-guide reveal" style="margin-top: 48px; display: flex; gap: 20px; align-items: center; background: white; padding: 24px; border-radius: 20px; border: 1px solid rgba(15,42,29,0.05);">
+          <div style="flex: 1; text-align: center;">
+            <div style="font-size: 32px; margin-bottom: 8px;">🚜</div>
+            <div style="font-size: 14px; font-weight: 700;">You Grow</div>
+          </div>
+          <div style="font-size: 24px; opacity: 0.3;">➔</div>
+          <div style="flex: 1; text-align: center;">
+            <div style="font-size: 32px; margin-bottom: 8px;">🚢</div>
+            <div style="font-size: 14px; font-weight: 700;">We Send</div>
+          </div>
+          <div style="font-size: 24px; opacity: 0.3;">➔</div>
+          <div style="flex: 1; text-align: center;">
+            <div style="font-size: 32px; margin-bottom: 8px;">💰</div>
+            <div style="font-size: 14px; font-weight: 700;">You Earn More</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="markets-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-label" style="margin-top: 40px;">Target Markets</div>
+        <div class="markets-grid">
+          <div class="market-card reveal">
+            <div class="market-id">
+              UAE
+              <div class="market-id-glow"></div>
+            </div>
+            <h3>Dubai & Middle East</h3>
+            <div class="market-crops">
+              <div class="market-crops-label">What they buy:</div>
+              <div class="market-crops-icons">🥭 🧅 📦</div>
+              <div style="font-size: 11px; margin-top: 4px;">Mangoes, Onions & More</div>
+            </div>
+            <p>The favorite market for Indian fruits. Very high demand means <strong>better earnings</strong> for you.</p>
+            <div class="market-benefit">💰 Better Price</div>
+            <div class="market-trust">🛡️ 100% Safe Payments</div>
+          </div>
+          <div class="market-card reveal">
+            <div class="market-id">
+              EU
+              <div class="market-id-glow"></div>
+            </div>
+            <h3>Europe & UK</h3>
+            <div class="market-crops">
+              <div class="market-crops-label">What they buy:</div>
+              <div class="market-crops-icons">🍇 🍓 🥬</div>
+              <div style="font-size: 11px; margin-top: 4px;">Grapes, Berries & Veg</div>
+            </div>
+            <p>They pay the <strong>highest price</strong> for your clean, organic crops. Your quality is famous here.</p>
+            <div class="market-benefit">💎 Best Value</div>
+            <div class="market-trust">Verified Quality ✅</div>
+          </div>
+          <div class="market-card reveal">
+            <div class="market-id">
+              USA
+              <div class="market-id-glow"></div>
+            </div>
+            <h3>United States</h3>
+            <div class="market-crops">
+              <div class="market-crops-label">What they buy:</div>
+              <div class="market-crops-icons">🌶️ 🍚 🥜</div>
+              <div style="font-size: 11px; margin-top: 4px;">Spices, Rice & Nuts</div>
+            </div>
+            <p>The biggest market. They buy in <strong>huge quantities</strong>, giving your farm safety for years.</p>
+            <div class="market-benefit">🚜 Long-Term Trust</div>
+            <div class="market-trust">World-Class Trade 🌎</div>
+          </div>
+          <div class="market-card reveal">
+            <div class="market-id">
+              ASIA
+              <div class="market-id-glow"></div>
+            </div>
+            <h3>Singapore & Asia</h3>
+            <div class="market-crops">
+              <div class="market-crops-label">What they buy:</div>
+              <div class="market-crops-icons">🥦 🍎 🧴</div>
+              <div style="font-size: 11px; margin-top: 4px;">Veg, Fruits & Foods</div>
+            </div>
+            <p>Our neighbors love Indian food. <strong>Very fast transport</strong> keeps your crops fresh and profits steady.</p>
+            <div class="market-benefit">📈 Fast Profit</div>
+            <div class="market-trust">Direct Delivery 🚚</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products-section">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Product Categories</div>
+          <div class="section-title">What We Export</div>
+        </div>
+        <div class="products-grid">
+          <div class="product-tag reveal">
+            <div class="product-badge">Verified</div>
+            <div class="product-icon">🥬</div>
+            <h4>Fresh Vegetables</h4>
+          </div>
+          <div class="product-tag reveal">
+            <div class="product-badge">IQF</div>
+            <div class="product-icon">❄️</div>
+            <h4>Frozen Vegetables</h4>
+          </div>
+          <div class="product-tag reveal">
+            <div class="product-badge">Prime</div>
+            <div class="product-icon">🍎</div>
+            <h4>Premium Fruits</h4>
+          </div>
+          <div class="product-tag reveal">
+            <div class="product-badge">Pure</div>
+            <div class="product-icon">🧪</div>
+            <h4>Dehydrated Powders</h4>
+          </div>
+          <div class="product-tag reveal">
+            <div class="product-badge">B2B</div>
+            <div class="product-icon">🏭</div>
+            <h4>Value Added Foods</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== FARMERS PAGE ===== -->
+  <div class="page" id="page-farmers">
+    <section class="farmer-section" style="padding: 140px 0 100px;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">The Farmer First Network</div>
+          <div class="section-title">Empowering Local FPOs to<br>Build Global Legacies</div>
+          <div class="section-subtitle">We don't buy from the market. We build the market for the growers. Join the BFSF
+            sourcing network today.</div>
+        </div>
+        <div class="farmer-model">
+          <div class="farmer-flow-visual reveal">
+            <div class="farmer-flow-title">The "Safe Foods" Sourcing Path</div>
+            <div class="farmer-step">
+              <div class="farmer-step-connector">
+                <div class="farmer-step-dot"></div>
+                <div class="farmer-step-line"></div>
+              </div>
+              <div class="farmer-step-content">
+                <h4>Cluster Mapping</h4>
+                <p>Identifying high-potential FPOs in untapped regions of Central & Eastern India.</p>
+              </div>
+            </div>
+            <div class="farmer-step">
+              <div class="farmer-step-connector">
+                <div class="farmer-step-dot"></div>
+                <div class="farmer-step-line"></div>
+              </div>
+              <div class="farmer-step-content">
+                <h4>Tech-Led Scouting</h4>
+                <p>Digital registration and farm-level audit for traceability and compliance.</p>
+              </div>
+            </div>
+            <div class="farmer-step">
+              <div class="farmer-step-connector">
+                <div class="farmer-step-dot"></div>
+                <div class="farmer-step-line"></div>
+              </div>
+              <div class="farmer-step-content">
+                <h4>Precision Aggregation</h4>
+                <p>Standardised sorting and grading at decentralized fulfilment centres.</p>
+              </div>
+            </div>
+            <div class="farmer-step">
+              <div class="farmer-step-connector">
+                <div class="farmer-step-dot"></div>
+              </div>
+              <div class="farmer-step-content">
+                <h4>Direct Export Linkage</h4>
+                <p>Produce reaches global markets without passing through any middlemen.</p>
+              </div>
+            </div>
+          </div>
+          <div class="farmer-features">
+            <div class="farmer-feature reveal">
+              <div class="farmer-feature-icon">🤝</div>
+              <div>
+                <h4>Zero Hidden Agencies</h4>
+                <p>We work on a high-trust, direct-to-FPO procurement model, maximizing farmer realization.</p>
+              </div>
+            </div>
+            <div class="farmer-feature reveal">
+              <div class="farmer-feature-icon">🛡️</div>
+              <div>
+                <h4>Traceability Systems</h4>
+                <p>Digital tools providing farm-to-fork provenance data, enabling buyers to verify origin, practices,
+                  and safety of every consignment.</p>
+              </div>
+            </div>
+            <div class="farmer-feature reveal">
+              <div class="farmer-feature-icon">🌿</div>
+              <div>
+                <h4>Sustainable Farming</h4>
+                <p>Promoting environmentally responsible agricultural practices that improve soil health, reduce input
+                  costs, and align with global sustainability standards.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== IMPACT PAGE ===== -->
+  <div class="page" id="page-impact">
+    <section class="impact-section" style="padding: 140px 0 100px;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Empowerment in Numbers</div>
+          <div class="section-title">Creating Wealth in<br>Underserved Rural Markets</div>
+          <div class="section-subtitle">Our impact is measured in the lives changed at the farm gate and the resilience
+            of the export chains we build.</div>
+        </div>
+        <div class="impact-grid">
+          <div class="impact-card reveal">
+            <div class="impact-card-num">25%+</div>
+            <h3>Income Growth</h3>
+            <p>Targeted increase in average realization per smallholder farmer through direct export linkage and wastage
+              reduction.</p>
+          </div>
+          <div class="impact-card reveal">
+            <div class="impact-card-num">120k</div>
+            <h3>Direct Lives</h3>
+            <p>Small farmers and family members impacted across the Indian heartland through our localized aggregation
+              and processing hubs.</p>
+          </div>
+          <div class="impact-card reveal">
+            <div class="impact-card-num">40%</div>
+            <h3>Waste Reduction</h3>
+            <p>Estimated reduction in post-harvest losses through immediate cold-chain integration and processing at the
+              sourcing clusters.</p>
+          </div>
+          <div class="impact-card reveal">
+            <div class="impact-card-num">30%</div>
+            <h3>Women Workforce</h3>
+            <p>Targeting significant female participation in our decentralized processing, grading, and sorting units
+              across rural India.</p>
+          </div>
+          <div class="impact-card reveal">
+            <div class="impact-card-num">100%</div>
+            <h3>Net-Zero Traceability</h3>
+            <p>Commitment to a fully transparent supply chain that rewards sustainable farming practices and verified
+              origin data.</p>
+          </div>
+          <div class="impact-card reveal">
+            <div class="impact-card-num">₹2k Cr</div>
+            <h3>Export Target</h3>
+            <p>Aiming to handle ₹2,000 crores worth of high-value agri exports from India's FPOs within the next three
+              years.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== LEADERSHIP PAGE ===== -->
+  <div class="page" id="page-leadership">
+    <section style="padding: 140px 0 100px;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Our Leadership</div>
+          <div class="section-title">Guided by Expertise,<br>Driven by Purpose</div>
+          <div class="section-subtitle">BFSF is led by visionaries with decades of experience in global agri-trade, food
+            technology, and rural development.</div>
+        </div>
+        <div class="leader-card reveal" style="margin-bottom: 48px;">
+          <div class="leader-portrait">
+            <div class="leader-portrait-initials">PS</div>
+            <div class="leader-portrait-name">Pravesh Sharma</div>
+            <div class="leader-portrait-title">Founder & Promoter</div>
+            <a href="#" class="btn-primary" style="margin-top: 32px; padding: 10px 20px; font-size: 13px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);">Connect on LinkedIn</a>
+          </div>
+          <div class="leader-info">
+            <h3>Pravesh Sharma</h3>
+            <div class="leader-role">Founder & Promoter</div>
+            <p class="leader-bio">A former 1982-batch IAS officer with over 34 years of distinguished service in Madhya
+              Pradesh and the Government of India, Pravesh Sharma is one of India's foremost architects of farmer
+              producer organisation (FPO) policy and practice. Since taking voluntary retirement in 2016, he has
+              dedicated himself to building agri-startups and institutional platforms that connect India's smallholder
+              farmers to organised markets.</p>
+            <div class="leader-milestones">
+              <div class="leader-milestone">
+                <div class="leader-milestone-dot"></div>
+                <span><strong>Director</strong>, Prime Minister's Office (PMO)</span>
+              </div>
+              <div class="leader-milestone">
+                <div class="leader-milestone-dot"></div>
+                <span><strong>Agriculture Secretary</strong>, Government of Madhya Pradesh</span>
+              </div>
+              <div class="leader-milestone">
+                <div class="leader-milestone-dot"></div>
+                <span><strong>Head</strong>, India Field Unit — IFAD (United Nations)</span>
+              </div>
+              <div class="leader-milestone">
+                <div class="leader-milestone-dot"></div>
+                <span><strong>Managing Director</strong>, SFAC — Launched India's national FPO project</span>
+              </div>
+              <div class="leader-milestone">
+                <div class="leader-milestone-dot"></div>
+                <span><strong>Whole Time Director</strong>, Samunnati (2021–2026)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== CONTACT PAGE ===== -->
+  <div class="page" id="page-contact">
+    <section style="padding: 140px 0 80px;">
+      <div class="container">
+        <div class="reveal" style="text-align: center;">
+          <div class="section-label">Get In Touch</div>
+          <div class="section-title">Partner With Us</div>
+          <div class="section-subtitle" style="margin: 0 auto;">Whether you're a global buyer, an FPO, or a processing
+            partner — there's a place
+            for you in the BFSF ecosystem.</div>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-card-icon" style="background: #FEF3E2;">🌍</div>
+            <h3>Export Buyers</h3>
+            <p>Access certified, traceable Indian agri-products — fresh, frozen, dehydrated, and specialty — delivered
+              reliably to your specifications.</p>
+            <button class="btn-primary" onclick="scrollToForm()">Request Product Catalog →</button>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-card-icon" style="background: #E8F5E9;">🌾</div>
+            <h3>FPOs & Farmer Groups</h3>
+            <p>Join our sourcing network to access export markets, certification support, training, and premium pricing
+              for your produce.</p>
+            <button class="btn-primary" onclick="scrollToForm()">Join Sourcing Network →</button>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-card-icon" style="background: #E3F2FD;">🏭</div>
+            <h3>Processing Partners</h3>
+            <p>Collaborate on processing, cold chain, and logistics infrastructure — leverage underutilised IQF and
+              storage capacity at scale.</p>
+            <button class="btn-primary" onclick="scrollToForm()">Explore Collaboration →</button>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal" id="contactForm">
+          <div class="contact-info-sidebar">
+            <h3>Direct Connect</h3>
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div class="info-text">
+                <h4>Head Office</h4>
+                <p>Bharat FPO Safe Foods,<br>A-Wing, Corporate Plaza,<br>New Delhi, India</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div class="info-text">
+                <h4>Email Us</h4>
+                <p>info@bharatfposafefoods.com<br>support@bfsf.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕒</div>
+              <div class="info-text">
+                <h4>Hours</h4>
+                <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 2:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-content">
+            <h3>Contact Us</h3>
+            <p>Fill in the details below and our team will get back to you within 24 hours.</p>
+            <form id="contact-form">
+              <!-- Web3Forms Access Key - You will need to get your own key from web3forms.com -->
+              <input type="hidden" name="access_key" value="0f65aad6-e420-4c3f-ae32-d17d01301a28">
+              
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>Full Name</label>
+                  <input type="text" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                  <label>Organisation</label>
+                  <input type="text" name="organization" placeholder="Company / FPO name">
+                </div>
+                <div class="form-group">
+                  <label>Email</label>
+                  <input type="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label>Phone</label>
+                  <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX">
+                </div>
+                <div class="form-group">
+                  <label>I Am A</label>
+                  <select name="category">
+                    <option value="">Select your category</option>
+                    <option>Export Buyer</option>
+                    <option>FPO / Farmer Group</option>
+                    <option>Processing / Logistics Partner</option>
+                    <option>Investor</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Country / Region</label>
+                  <input type="text" name="location" placeholder="Your location">
+                </div>
+                <div class="form-group full">
+                  <label>Message</label>
+                  <textarea name="message" placeholder="Tell us what you're looking for..." required></textarea>
+                </div>
+              </div>
+              <div class="form-submit" style="justify-content: flex-start; margin-top: 24px;">
+                <button type="submit" class="btn-primary">Send Message →</button>
+              </div>
+              <div id="form-result" style="margin-top: 16px; font-weight: 600; font-size: 14px;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Bharat FPO <span>Safe Foods</span></h3>
+          <p>India's first one-stop export fulfilment ecosystem for small and marginal farmers, FPOs, and
+            agri-entrepreneurs. Building trusted global agri-export channels from India's heartland.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('about')">About Us</a></li>
+            <li><a href="#" onclick="showPage('leadership')">Leadership</a></li>
+            <li><a href="#" onclick="showPage('impact')">Impact</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('ecosystem')">Our Services</a></li>
+            <li><a href="#" onclick="showPage('markets')">Markets</a></li>
+            <li><a href="#" onclick="showPage('farmers')">Farmer Network</a></li>
+            <li><a href="#" onclick="showPage('markets')">Products</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:info@bharatfposafefoods.com">info@bharatfposafefoods.com</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bharat FPO Safe Foods Pvt. Ltd. All rights reserved.</p>
+        <div class="footer-tagline">From Indian Farms to Global Tables</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bfsf-scripts.js"></script>
+</body>
+
+</html>
